@@ -1,0 +1,44 @@
+{
+  "directo:1546888860758315048:1540005467156119684": [
+    {
+      "rol": "Usuario",
+      "contenido": "QUE ES EL CALENTAMIENTO GLOBAL"
+    },
+    {
+      "rol": "Zelin",
+      "contenido": "El calentamiento global es el aumento sostenido de la temperatura promedio de la superficie terrestre y los océanos, impulsado principalmente por la concentración de gases de efecto invernadero—como CO₂, CH₄ y N₂O—producidos por actividades humanas (combustión de combustibles fósiles, deforestación y agricultura intensiva). Esta subida térmica altera los patrones climáticos, provoca un incremento de eventos extremos (huracanes, sequías e inundaciones), eleva el nivel del mar y afecta ecosistemas y agricultura, comprometiendo la seguridad alimentaria y la salud pública. La mitigación implica reducir emisiones, avanzar en energías renovables y adoptar prácticas más sostenibles a nivel individual y colectivo."
+    },
+    {
+      "rol": "Usuario",
+      "contenido": "hola estoy utilizando open IA la api key que añadi"
+    },
+    {
+      "rol": "Zelin",
+      "contenido": "Lo siento, ocurrió un error procesando tu solicitud: litellm.AuthenticationError: AuthenticationError: OpenAIException - Incorrect API key provided: tu_api_k*************aqui. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    {
+      "rol": "Usuario",
+      "contenido": "Si eres la api key de open ai o chat gpt"
+    },
+    {
+      "rol": "Zelin",
+      "contenido": "Lo siento, ocurrió un error procesando tu solicitud: litellm.AuthenticationError: AuthenticationError: OpenAIException - Incorrect API key provided: tu_api_k*************aqui. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    {
+      "rol": "Usuario",
+      "contenido": "hoila"
+    },
+    {
+      "rol": "Zelin",
+      "contenido": "Lo siento, ocurrió un error procesando tu solicitud: litellm.AuthenticationError: AuthenticationError: OpenAIException - Incorrect API key provided: tu_api_k*************aqui. You can find your API key at https://platform.openai.com/account/api-keys."
+    },
+    {
+      "rol": "Usuario",
+      "contenido": "y que paso"
+    },
+    {
+      "rol": "Zelin",
+      "contenido": "Lo siento, ocurrió un error procesando tu solicitud: litellm.AuthenticationError: AuthenticationError: OpenAIException - Incorrect API key provided: tu_api_k*************aqui. You can find your API key at https://platform.openai.com/account/api-keys."
+    }
+  ]
+}
