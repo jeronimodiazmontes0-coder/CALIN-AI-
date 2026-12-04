@@ -68,3 +68,10 @@ El cliente Android usa el mismo motor Python. Las claves de los proveedores perm
 5. En Calin AI, introduce `http://IP-DEL-PC:5000` y pulsa **Guardar**.
 
 El PC debe permanecer encendido y el firewall de Windows debe permitir conexiones privadas al puerto 5000 mientras uses el chat.
+
+
+Dato importante: 
+
+Cuando vayan a descargar el código deben tener la aplicación de vscode o donde modificar el código para encender el bot 
+
+¿Cómo puedo encenderlo con ir a main.py y darle a modo debug y si les aparece subway id y se a despertado (nameid) como por ejemplo Calin ai ya a aprendido 
