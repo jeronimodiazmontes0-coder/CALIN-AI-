@@ -1,6 +1,6 @@
-# Zelin AI
+# Calin AI
 
-Proyecto inicial de servidor IA para el asistente Zelin.
+Proyecto inicial de servidor IA para el asistente Calin AI.
 
 ## Archivos principales
 
@@ -24,7 +24,7 @@ copy .env.example .env
 3. Abre `.env` y configura tus valores reales:
 
 - `OPENAI_API_KEY`
-- `GEMINI_API_KEY`
+- `Groq_API_KEY`
 - `TOGETHER_API_KEY`
 - `OLLAMA_API_BASE` (opcional, por defecto `http://localhost:11434`)
 
