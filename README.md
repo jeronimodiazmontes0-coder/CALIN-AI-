@@ -69,6 +69,9 @@ El cliente Android usa el mismo motor Python. Las claves de los proveedores perm
 
 El PC debe permanecer encendido y el firewall de Windows debe permitir conexiones privadas al puerto 5000 mientras uses el chat.
 
+<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/4fe10748-d8fe-4cdd-8c1e-08ddcdae4e72" />
+
+
 
 Nota importante:
 
