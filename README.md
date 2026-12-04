@@ -70,8 +70,8 @@ El cliente Android usa el mismo motor Python. Las claves de los proveedores perm
 El PC debe permanecer encendido y el firewall de Windows debe permitir conexiones privadas al puerto 5000 mientras uses el chat.
 
 
-Dato importante: 
+Nota importante:
 
-Cuando vayan a descargar el código deben tener la aplicación de vscode o donde modificar el código para encender el bot 
+Al descargar el código, necesitarás la aplicación VS Code —u otra herramienta de edición de código— para poder ejecutar el bot.
 
-¿Cómo puedo encenderlo con ir a main.py y darle a modo debug y si les aparece subway id y se a despertado (nameid) como por ejemplo Calin ai ya a aprendido 
+Para iniciarlo, abre el archivo `main.py` y activa el modo de depuración (debug mode). Si aparece un «subway ID» y un mensaje que indica que el bot ha «despertado» (por ejemplo: «Calin AI has awakened»), significa que ya está en funcionamiento.
